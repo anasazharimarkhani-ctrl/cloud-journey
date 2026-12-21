@@ -1,0 +1,6 @@
+*.pem
+*.log
+.env
+id_ed25519
+id_ed25519.pub
+__pycache__/
