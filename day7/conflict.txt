@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-versi main
-=======
-versi cuba
->>>>>>> cuba
+versi main dan versi cuba digabungkan
